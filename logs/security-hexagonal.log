@@ -1,0 +1,132 @@
+2026-07-14 12:57:48 [main] INFO  c.e.s.AuthenticationIntegrationTest - Starting AuthenticationIntegrationTest using Java 17.0.19 with PID 30784 (started by eccalcin in C:\Users\eccalcin\OneDrive - NTT DATA EMEAL\NTTDATA\bootcamp\projects\PROJECT_SPRING_SECURITY\jwt-security-hexagonal)
+2026-07-14 12:57:48 [main] DEBUG c.e.s.AuthenticationIntegrationTest - Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-07-14 12:57:48 [main] INFO  c.e.s.AuthenticationIntegrationTest - The following 1 profile is active: "test"
+2026-07-14 12:57:51 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-14 12:57:51 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 221 ms. Found 1 JPA repository interface.
+2026-07-14 12:57:53 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-14 12:57:53 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-07-14 12:57:54 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-14 12:57:55 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-14 12:57:55 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-14 12:57:56 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-07-14 12:57:56 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-14 12:57:56 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-14 12:57:57 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-14 12:57:58 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 12:57:59 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-07-14 12:57:59 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-14 12:58:01 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 5 endpoints beneath base path '/actuator'
+2026-07-14 12:58:01 [main] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-07-14 12:58:02 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-07-14 12:58:03 [main] DEBUG c.e.s.a.o.s.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-07-14 12:58:03 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-14 12:58:03 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-14 12:58:03 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-07-14 12:58:03 [main] INFO  c.e.s.AuthenticationIntegrationTest - Started AuthenticationIntegrationTest in 15.883 seconds (process running for 18.196)
+2026-07-14 12:58:05 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:58:05 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:58:05 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:58:05 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: loginuser
+2026-07-14 12:58:05 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: loginuser
+2026-07-14 12:58:06 [main] INFO  c.e.s.a.service.RegistrationService - User registered successfully: loginuser
+2026-07-14 12:58:06 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2026-07-14 12:58:06 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:58:06 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2026-07-14 12:58:06 [main] INFO  c.e.s.adapter.in.web.LoginController - Login request for username: loginuser
+2026-07-14 12:58:06 [main] INFO  c.e.s.a.service.LoginService - Attempting to login user: loginuser
+2026-07-14 12:58:06 [main] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2026-07-14 12:58:06 [main] INFO  c.e.s.a.service.LoginService - User logged in successfully: loginuser
+2026-07-14 12:58:06 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:58:06 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:58:06 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:58:06 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: testuser
+2026-07-14 12:58:06 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: testuser
+2026-07-14 12:58:07 [main] INFO  c.e.s.a.service.RegistrationService - User registered successfully: testuser
+2026-07-14 12:58:07 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:58:07 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:58:07 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:58:07 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: duplicateuser
+2026-07-14 12:58:07 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: duplicateuser
+2026-07-14 12:58:07 [main] INFO  c.e.s.a.service.RegistrationService - User registered successfully: duplicateuser
+2026-07-14 12:58:07 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:58:07 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:58:07 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:58:07 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: duplicateuser
+2026-07-14 12:58:07 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: duplicateuser
+2026-07-14 12:58:07 [main] ERROR c.e.s.config.GlobalExceptionHandler - Runtime exception: Username already exists: duplicateuser
+2026-07-14 12:58:07 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2026-07-14 12:58:07 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:58:07 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2026-07-14 12:58:07 [main] INFO  c.e.s.adapter.in.web.LoginController - Login request for username: nonexistent
+2026-07-14 12:58:07 [main] INFO  c.e.s.a.service.LoginService - Attempting to login user: nonexistent
+2026-07-14 12:58:07 [main] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Failed to find user 'nonexistent'
+2026-07-14 12:58:07 [main] ERROR c.e.s.config.GlobalExceptionHandler - Bad credentials: Bad credentials
+2026-07-14 12:58:08 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 12:58:08 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-14 12:58:08 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-14 12:58:55 [main] INFO  c.e.s.AuthenticationIntegrationTest - Starting AuthenticationIntegrationTest using Java 17.0.19 with PID 41588 (started by eccalcin in C:\Users\eccalcin\OneDrive - NTT DATA EMEAL\NTTDATA\bootcamp\projects\PROJECT_SPRING_SECURITY\jwt-security-hexagonal)
+2026-07-14 12:58:55 [main] DEBUG c.e.s.AuthenticationIntegrationTest - Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-07-14 12:58:55 [main] INFO  c.e.s.AuthenticationIntegrationTest - The following 1 profile is active: "test"
+2026-07-14 12:58:58 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-14 12:58:59 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 207 ms. Found 1 JPA repository interface.
+2026-07-14 12:59:00 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-14 12:59:01 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-07-14 12:59:01 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-14 12:59:02 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-14 12:59:02 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-14 12:59:03 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-07-14 12:59:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-14 12:59:03 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-14 12:59:05 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-14 12:59:05 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 12:59:06 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-07-14 12:59:07 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-14 12:59:09 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 5 endpoints beneath base path '/actuator'
+2026-07-14 12:59:09 [main] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-07-14 12:59:10 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-07-14 12:59:11 [main] DEBUG c.e.s.a.o.s.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-07-14 12:59:11 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-14 12:59:11 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-14 12:59:11 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-07-14 12:59:11 [main] INFO  c.e.s.AuthenticationIntegrationTest - Started AuthenticationIntegrationTest in 16.845 seconds (process running for 19.144)
+2026-07-14 12:59:13 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:59:13 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:59:13 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:59:14 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: loginuser
+2026-07-14 12:59:14 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: loginuser
+2026-07-14 12:59:15 [main] INFO  c.e.s.a.service.RegistrationService - User registered successfully: loginuser
+2026-07-14 12:59:15 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2026-07-14 12:59:15 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:59:15 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2026-07-14 12:59:15 [main] INFO  c.e.s.adapter.in.web.LoginController - Login request for username: loginuser
+2026-07-14 12:59:15 [main] INFO  c.e.s.a.service.LoginService - Attempting to login user: loginuser
+2026-07-14 12:59:15 [main] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
+2026-07-14 12:59:15 [main] INFO  c.e.s.a.service.LoginService - User logged in successfully: loginuser
+2026-07-14 12:59:15 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:59:15 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:59:15 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:59:15 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: testuser
+2026-07-14 12:59:15 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: testuser
+2026-07-14 12:59:16 [main] INFO  c.e.s.a.service.RegistrationService - User registered successfully: testuser
+2026-07-14 12:59:16 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:59:16 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:59:16 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:59:16 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: duplicateuser
+2026-07-14 12:59:16 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: duplicateuser
+2026-07-14 12:59:16 [main] INFO  c.e.s.a.service.RegistrationService - User registered successfully: duplicateuser
+2026-07-14 12:59:16 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/register
+2026-07-14 12:59:16 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:59:16 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/register
+2026-07-14 12:59:16 [main] INFO  c.e.s.a.i.web.RegistrationController - Registration request for username: duplicateuser
+2026-07-14 12:59:16 [main] INFO  c.e.s.a.service.RegistrationService - Attempting to register user: duplicateuser
+2026-07-14 12:59:16 [main] ERROR c.e.s.config.GlobalExceptionHandler - Runtime exception: Username already exists: duplicateuser
+2026-07-14 12:59:16 [main] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/auth/login
+2026-07-14 12:59:16 [main] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
+2026-07-14 12:59:16 [main] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/auth/login
+2026-07-14 12:59:16 [main] INFO  c.e.s.adapter.in.web.LoginController - Login request for username: nonexistent
+2026-07-14 12:59:16 [main] INFO  c.e.s.a.service.LoginService - Attempting to login user: nonexistent
+2026-07-14 12:59:16 [main] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Failed to find user 'nonexistent'
+2026-07-14 12:59:16 [main] ERROR c.e.s.config.GlobalExceptionHandler - Bad credentials: Bad credentials
+2026-07-14 12:59:17 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-14 12:59:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-14 12:59:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
